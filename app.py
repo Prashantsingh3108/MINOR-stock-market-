@@ -20,7 +20,7 @@ from tools import (
 load_dotenv()
 
 st.set_page_config(
-    page_title="MarketX | Stock Intelligence",
+    page_title="Niveshak AI ",
     page_icon="📈",
     layout="wide",
     initial_sidebar_state="expanded",
